@@ -1,0 +1,6 @@
+You were debugging a ROS 2 / MoveIt pour node where the robot's "move in front of bottle" step crashed. There were two bugs in MotionPlanner.py:
+
+plan_cartesian was a regular function returning None, so await failed.
+Its callback passed res.solution into execute_plan, which unwrapped .solution a second time and killed the node.
+
+The fix is to pass the whole response to execute_plan and make plan_cartesian an async function that returns the goal handle, with a None check in move_to_pose. Afterward you hit a repeating fer_joint2 "out of limits" error, which shows the joint sitting at its -1.7628 rad lower bound. It's likely caused by a bad starting config, a Cartesian move pushing the joint there, or mismatched limits. I suggested checking /joint_states to tell which, and I still need to know whether it appears at launch or only after the bottle move begins.

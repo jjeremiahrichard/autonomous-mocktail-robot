@@ -1,0 +1,91 @@
+[1] GPT-6 (ChatGPT/Codex). OpenAI. Used On: December 4 and 10, 2026.
+    Summary (with AI): Codex assisted with designing and implementing the
+    passive AprilTag camera calibration tools, inspecting robot transforms,
+    and writing offline checks, tests, and lab instructions. During the
+    review, it explained the calibration code, simplified the preview key
+    comparisons, and helped with docstrings, citations, lint fixes, and ROS
+    build and test verification for cli.py, depth_check.py, and mount_fit.py.
+
+[2] Claude Sonnet 5.5. Anthropic. Used on 12/3/26. Summary with AI Transcript: ai_citations/citation2_transcript.txt
+    Used to debug pose and invalid goal states.
+
+[3] Claude Sonnet 5.5. Anthropic. Used on 12/3/26. Summary with AI Transcript: ai_citations/citation3_transcript.txt
+    Used to debug an await and async error and an error with hitting joint limits.
+
+[4] Claude Sonnet 5.5. Anthropic. Used on 12/5/26. Summary with AI Transcript: ai_citations/citation4_transcript.txt
+    Used to fix orientation constraint and calculate quaternion.
+
+[5] Claude Sonnet 5.5. Anthropic. Used on 12/7/26. Summary with AI Transcript: ai_citations/citation5_transcript.txt
+    Used to debug integration with YOLO packages and TypeError from pour_node.py.
+
+[6] Claude Sonnet 5.5. Anthropic. Used on 12/5/26. Summary with AI Transcript: ai_citations/citation6_transcript.txt
+    Used to debug errors when starting up Franka and changing to use grasp action.
+
+[7] Claude Sonnet 5.5. Anthropic. Used on 12/9/26.
+    Used to calculate a quaternion for gripper orientation. 
+
+[8] Claude Sonnet 5.5. Anthropic. Used on 12/8/26. Summary with AI Transcript: ai_citations/citation8_transcript.txt
+    Used to debug calling of reverse trajectory function and MoveIt errors.
+
+[9] Claude Sonnet 5.5. Antrhopic. Used on 12/9/26. Summary with AI Transcript: ai_citations/citation9_transcript.txt
+    Used to debug reverse trajectory errors and invalid goal state for mixer.
+
+[10] https://ardalis.com/how-to-embed-youtube-video-in-github-readme-markdown/
+    Used to embed video thumbnail from youtube in README
+
+[16] OpenCV, Camera Calibration and 3D Reconstruction, calibrateRobotWorldHandEye.
+    https://docs.opencv.org/4.x/d9/d0c/group__calib3d.html
+    Used for the solver call and its input and output transform conventions in mount_fit.py.
+
+[17] OpenCV, Camera Calibration and 3D Reconstruction, solvePnPGeneric and SOLVEPNP_IPPE_SQUARE.
+    https://docs.opencv.org/4.x/d9/d0c/group__calib3d.html
+    Used for square-tag pose estimation and the required object point order in vision.py.
+
+[18] OpenCV, AprilTag dictionaries and marker detection through the ArUco API.
+    https://docs.opencv.org/4.x/de/d67/group__objdetect__aruco.html
+    https://docs.opencv.org/4.x/d5/dae/tutorial_aruco_detection.html
+    Used for the DICT_APRILTAG_* dictionaries with ArucoDetector in vision.py
+    and for generating a 36h11 AprilTag in test_calibration.py.
+
+[19] OpenCV, Geometric Image Transformations and Operations on Arrays.
+    https://docs.opencv.org/4.x/da/d54/group__imgproc__transform.html
+    https://docs.opencv.org/4.x/d2/de8/group__core__array.html
+    Used for getPerspectiveTransform and perspectiveTransform to select depth points
+    inside the tag face and recover the tag center pixel in depth_check.py.
+
+[20] Mili I. Shah, Solving the Robot-World/Hand-Eye Calibration Problem Using the
+    Kronecker Product. Journal of Mechanisms and Robotics, 5(3), 2013.
+    https://www.nist.gov/publications/solving-robot-worldhand-eye-calibration-problem-using-kronecker-product
+    Original method implemented by OpenCV's Shah solver called in mount_fit.py.
+
+[23] GPT-6 (ChatGPT/Codex). OpenAI. Used On: December 10, 2026.
+    Assisted with reviewing test_pour_interfaces.py, updating the missing-detection
+    test to use the current Paloma callback, documenting the test inputs, and
+    verifying the seven offline cases with mocked detections and motion calls.
+
+[24] Code copied from the Hackathon for using the realsense and modified for this project
+
+[25] AprilTag: https://github.com/AprilRobotics/apriltag-imgs/blob/master/tagStandard41h12/tag41_12_00152.png
+
+[26] https://docs.ultralytics.com/usage/python
+    Used on ~November 30
+
+[27] https://docs.ultralytics.com/modes/train
+    Used on ~November 30
+
+[28] Used for labeling our objects and downloading our data set 
+    https://app.roboflow.com 
+    Used on ~November 30
+
+[29] Claude Sonnet 5.5. Anthropic. Used on 12/8/2026.
+    Created docs/robot.py and docs/index.html
+    I setup the database myself and just added docstrings to robot.py. All else was genAI
+    Photos were taken off the internet
+
+[30] Claude Sonnet 5.5. Anthropic. Used on 12/8/2026.
+    Edited my orignal file to make the cup's rim detection better in detector.py
+
+[31] Claude Sonnet 5.5. Anthropic. Used on 12/7/2026.
+    Had the genAI take my initial test.py (not in this repo since it was used for testing vision) that I was using for YOLO 
+    and modify it to work as functions instead of just a script. The detector.py file was generated from my original code and 
+    then I made edits on top of it like for tuning, other features, and updates.
