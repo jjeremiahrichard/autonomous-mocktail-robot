@@ -3,8 +3,13 @@ Authors: Karissa Barbu, Gina Jiang, Marika Ragnartz, Jeremiah Richard
 
 Motion contains a library to simplify planning with the /move_group node, and allows the Franka FER arm to pour a drink of up to four different juices into a cup. The bottle positions and cup position are detected from computer vision.
 
-[![pouring demo](https://img.youtube.com/vi/z2Kwc_0eRWs/0.jpg)](https://www.youtube.com/watch?v=z2Kwc_0eRWs)
-
+<p align="center">
+  <img src="media/pouring.webp" width="324" alt="The Franka arm picks up bottles, pours each ingredient into a cup and returns the bottles to the table.">
+  <br>
+  <em>Full demo · 2× speed · silent loop</em>
+  <br>
+  <a href="https://www.youtube.com/watch?v=z2Kwc_0eRWs">Watch at original speed on YouTube</a>
+</p>
 
 ## Jeremiah Richard’s contributions
 
